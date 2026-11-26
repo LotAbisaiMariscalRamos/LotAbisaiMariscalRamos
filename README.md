@@ -1,8 +1,5 @@
-[README (1).md](https://github.com/user-attachments/files/35488111/README.1.md)
-## Hi there 👋
-
-<!--
-**LotAbi# Hola, soy Lot Abisai Mariscal Ramos
+[README (1).md](https://github.com/LotAbisaiMariscalRamos)
+# Hola, soy Lot Abisai Mariscal Ramos
 
 ### Middle Software Developer
 
@@ -46,16 +43,4 @@ Soy un desarrollador de software enfocado en el Back-End y la ingeniería de sof
 
 ## 📫 Cómo contactarme
 
-* [Portafolio o Correo](mailto:lotaby@gmail.com)saiMariscalRamos/LotAbisaiMariscalRamos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* [Portafolio o Correo](mailto:lotaby@gmail.com)
