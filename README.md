@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/LotAbisaiMariscalRamos)
 # Hola, soy Lot Abisai Mariscal Ramos
 
 ### Middle Software Developer
